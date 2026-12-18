@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "url": "https://raw.githubusercontent.com/cagdaskemaloglu/torva-firmware/main/firmware/ESP32_Light.ino.bin",
-  "md5": "d1bec5ad9833e01182677104377aaba4",
+  "md5": "5ec9d72424676ae4093177228fe8daf0",
   "notes": "Multi-channel lamps, lit-LED control, smaller firmware (updates are now sent from the app)"
 }
